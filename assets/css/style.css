@@ -470,3 +470,24 @@
     font-family: inherit;
 }
 
+
+/* ------ lists hopefully being fixed ----- */
+
+ol.OrderedList {
+    font-family: CMR;
+    font-size: 23px;
+    text-align: left;
+    margin-top: 13px;
+    margin-bottom: 25px;
+    line-height: 125%;
+    padding-left: 2.2em;
+    list-style-type: decimal;
+}
+
+ol.OrderedList li {
+    font-family: CMR;
+    font-size: 23px;
+    line-height: 125%;
+    margin-bottom: 4px;
+    padding-left: 3px;
+}
