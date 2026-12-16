@@ -1,0 +1,393 @@
+Running `bundle install --verbose` with bundler 4.1.2
+[DEPRECATED] Found x64-mingw32 in lockfile, which is deprecated and will be removed in the future.
+Found no changes, using resolution from the lockfile
+The definition is missing ["nokogiri-1.19.7"]
+HTTP GET https://index.rubygems.org/versions
+HTTP 206 Partial Content https://index.rubygems.org/versions
+Fetching gem metadata from https://rubygems.org/
+Looking up gems ["activesupport", "addressable", "base64", "bigdecimal", "coffee-script", "coffee-script-source", "colorator", "commonmarker", "concurrent-ruby", "connection_pool", "csv", "dnsruby", "drb", "em-websocket", "ethon", "eventmachine", "execjs", "faraday", "faraday-net_http", "ffi", "forwardable-extended", "gemoji", "github-pages", "github-pages-health-check", "html-pipeline", "http_parser.rb", "i18n", "jekyll", "jekyll-avatar", "jekyll-coffeescript", "jekyll-commonmark", "jekyll-commonmark-ghpages", "jekyll-default-layout", "jekyll-feed", "jekyll-gist", "jekyll-github-metadata", "jekyll-include-cache", "jekyll-mentions", "jekyll-optional-front-matter", "jekyll-paginate", "jekyll-readme-index", "jekyll-redirect-from", "jekyll-relative-links", "jekyll-remote-theme", "jekyll-sass-converter", "jekyll-seo-tag", "jekyll-sitemap", "jekyll-swiss", "jekyll-theme-architect", "jekyll-theme-cayman", "jekyll-theme-dinky", "jekyll-theme-hacker", "jekyll-theme-leap-day", "jekyll-theme-merlot", "jekyll-theme-midnight", "jekyll-theme-minimal", "jekyll-theme-modernist", "jekyll-theme-primer", "jekyll-theme-slate", "jekyll-theme-tactile", "jekyll-theme-time-machine", "jekyll-titles-from-headings", "jekyll-watch", "jemoji", "json", "kramdown", "kramdown-parser-gfm", "liquid", "listen", "logger", "mercenary", "mini_portile2", "minima", "minitest", "net-http", "net-protocol", "nokogiri", "octokit", "openssl", "pathutil", "prism", "public_suffix", "racc", "rb-fsevent", "rb-inotify", "rexml", "rouge", "rubyzip", "safe_yaml", "sass", "sass-listen", "sawyer", "securerandom", "simpleidn", "terminal-table", "timeout", "typhoeus", "tzinfo", "unicode-display_width", "uri", "webrick"]
+Looking up gems ["rake", "rspec", "functional-ruby", "ref", "builder", "memcache-client", "multi_json", "thread_safe", "method_source", "zeitwerk", "mutex_m", "benchmark", "stringio", "ruby-enum", "escape_utils", "rb_sys", "ruby2_keywords", "mime-types", "rack", "multipart-post", "faraday-excon", "faraday-net_http_persistent", "faraday-em_http", "faraday-em_synchrony", "faraday-httpclient", "faraday-patron", "faraday-rack", "faraday-multipart", "faraday-retry", "github-linguist", "github-markdown", "rinku", "sanitize", "selma", "net-dns", "classifier", "directory_watcher", "maruku", "open4", "RedCloth", "rdiscount", "albino", "pygments.rb", "commander", "redcarpet", "toml", "classifier-reborn", "jekyll-textile-converter", "sassc", "sass-embedded", "hoe", "strscan", "rb-fchange", "rb-kqueue", "celluloid", "celluloid-io", "ruby_dep", "net-ftp", "io-wait", "ipaddr", "jruby-openssl", "faraday_middleware", "hashie", "multi_xml", "rash", "netrc", "weakling", "mini_portile", "pkg-config", "thor", "psych", "uri_template", "yajl-ruby", "unf", "unicode-emoji"]
+Looking up gems ["ZenTest", "RubyInline", "rspec-core", "rspec-expectations", "rspec-mocks", "atomic", "ruby_parser", "rake-compiler-dock", "mime-types-data", "excon", "em-http-request", "net-http-persistent", "httpclient", "patron", "stemmer", "fast-stemmer", "mathn", "matrix", "syntax", "charlock_holmes", "rugged", "mini_mime", "cgi", "hpricot", "htmlentities", "crass", "nokogumbo", "rubypython", "posix-spawn", "highline", "parslet", "bundler", "win32-api", "timers", "facter", "celluloid-essentials", "celluloid-extras", "celluloid-fsm", "celluloid-pool", "celluloid-supervision", "dotenv", "nenv", "rspec-logsplit", "rubyforge", "gemcutter", "nio4r", "time", "oauth2", "roauth", "bouncy-castle-java", "google-protobuf", "jar-dependencies", "date", "unf_ext", "unicode-version"]
+Looking up gems ["diff-lcs", "rspec-support", "ParseTree", "sexp_processor", "em-socksify", "cookiejar", "cmath", "blankslate", "test-unit", "hitimes", "termios", "abbrev", "reline", "celluloid-gems", "coveralls", "rubocop", "CFPropertyList", "sys-admin", "win32console", "win32-dir", "windows-api", "windows-pr", "win32-security", "hocon", "sys-filesystem", "dotenv-deployment", "json_pure", "net-scp", "faraday-middleware", "httpauth", "jwt", "rash_alt", "version_gem", "snaky_hash", "auth-sanitizer", "anonymous_loader", "ruby-maven", "ffi-compiler"]
+Looking up gems ["SexpProcessor", "power_assert", "configuration", "mkrf", "io-console", "colorize", "rest-client", "simplecov", "term-ansicolor", "tins", "libxml-ruby", "nkf", "win32ole", "win32-registry", "rainbow", "parser", "backports", "powerpack", "ruby-progressbar", "astrolabe", "parallel", "jaro_winkler", "rubocop-ast", "regexp_parser", "language_server-protocol", "lint_roller", "tsort", "mcp", "ffi-win32-extensions", "mkmf-lite", "spruz", "net-ssh", "maven-tools", "ruby-maven-libs"]
+Looking up gems ["pattern-match", "simplecov-html", "docile", "lockfile", "simplecov_json_formatter", "rdoc", "http-cookie", "http-accept", "mize", "sync", "readline", "irb", "fiddle", "ast", "slop", "ptools", "memoist", "json_rpc_handler", "json-schema", "json_schemer", "needle", "jruby-pageant", "bcrypt_pbkdf", "rbnacl", "rbnacl-libsodium", "virtus"]
+Looking up gems ["domain_name", "sqlite3", "erb", "rbs", "protocol", "pp", "win32-file", "ecma-re-validator", "hana", "rdf", "descendants_tracker", "axiom-types", "coercible", "equalizer"]
+Looking up gems ["prettyprint", "win32-file-stat", "link_header", "hamster", "bcp47_spec", "ostruct", "ice_nine", "adamantium"]
+Looking up gems ["memoizable"]
+Using bigdecimal 4.1.4
+Using base64 0.3.0
+Using concurrent-ruby 1.3.8
+Using connection_pool 3.0.3
+Using drb 2.3.0
+Using i18n 1.15.2
+0:  bigdecimal (4.1.4) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/bigdecimal-4.1.4.gemspec
+Using json 3.3.0
+2:  concurrent-ruby (1.3.8) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/concurrent-ruby-1.3.8.gemspec
+Using prism 2.3.0
+4:  drb (2.3.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/drb-2.3.0.gemspec
+Using commonmarker 0.23.12
+1:  base64 (0.3.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/base64-0.3.0.gemspec
+Using eventmachine 1.2.7
+3:  connection_pool (3.0.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/connection_pool-3.0.3.gemspec
+Using http_parser.rb 0.8.1
+5:  i18n (1.15.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/i18n-1.15.2.gemspec
+Using ffi 1.15.4.pre1
+0:  json (3.3.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/json-3.3.0.gemspec
+Using racc 1.8.1
+2:  prism (2.3.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/prism-2.3.0.gemspec
+Using openssl 4.1.0
+4:  commonmarker (0.23.12) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/commonmarker-0.23.12.gemspec
+Using logger 1.7.0
+1:  eventmachine (1.2.7) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/eventmachine-1.2.7.gemspec
+Using minitest 6.1.0
+3:  http_parser.rb (0.8.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/http_parser.rb-0.8.1.gemspec
+Using securerandom 0.4.1
+5:  ffi (1.15.4.pre1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/ffi-1.15.4.pre1.gemspec
+Using tzinfo 2.0.6
+0:  racc (1.8.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/racc-1.8.1.gemspec
+Using bundler 4.1.2
+0:  bundler (4.1.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/bundler-4.1.2.gemspec
+Using uri 1.1.3
+4:  logger (1.7.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/logger-1.7.0.gemspec
+1:  minitest (6.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/minitest-6.1.0.gemspec
+Using activesupport 8.1.4.1
+Using public_suffix 5.1.1
+3:  securerandom (0.4.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/securerandom-0.4.1.gemspec
+Using addressable 2.10.0
+5:  tzinfo (2.0.6) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/tzinfo-2.0.6.gemspec
+Using coffee-script-source 1.12.2
+2:  openssl (4.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/openssl-4.1.0.gemspec
+Using execjs 2.10.2
+0:  uri (1.1.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/uri-1.1.3.gemspec
+Using coffee-script 2.4.1
+4:  activesupport (8.1.4.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/activesupport-8.1.4.1.gemspec
+Using colorator 1.1.0
+1:  public_suffix (5.1.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/public_suffix-5.1.1.gemspec
+Using csv 3.3.7
+3:  addressable (2.10.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/addressable-2.10.0.gemspec
+Using simpleidn 0.2.3
+5:  coffee-script-source (1.12.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/coffee-script-source-1.12.2.gemspec
+Using dnsruby 1.74.0
+2:  execjs (2.10.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/execjs-2.10.2.gemspec
+Using em-websocket 0.5.3
+0:  coffee-script (2.4.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/coffee-script-2.4.1.gemspec
+4:  colorator (1.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/colorator-1.1.0.gemspec
+Using ethon 0.19.2
+Using timeout 0.6.1
+1:  csv (3.3.7) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/csv-3.3.7.gemspec
+Using net-protocol 0.4.0
+3:  simpleidn (0.2.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/simpleidn-0.2.3.gemspec
+Using net-http 0.11.0
+5:  dnsruby (1.74.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/dnsruby-1.74.0.gemspec
+Using faraday-net_http 3.5.0
+2:  em-websocket (0.5.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/em-websocket-0.5.3.gemspec
+Using faraday 2.16.0
+0:  ethon (0.19.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/ethon-0.19.2.gemspec
+Using forwardable-extended 2.6.0
+4:  timeout (0.6.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/timeout-0.6.1.gemspec
+Using gemoji 4.1.0
+1:  net-protocol (0.4.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/net-protocol-0.4.0.gemspec
+3:  net-http (0.11.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/net-http-0.11.0.gemspec
+Using sawyer 0.9.3
+Using octokit 4.25.1
+5:  faraday-net_http (3.5.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/faraday-net_http-3.5.0.gemspec
+Using typhoeus 1.8.0
+2:  faraday (2.16.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/faraday-2.16.0.gemspec
+Using github-pages-health-check 1.18.2
+0:  forwardable-extended (2.6.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/forwardable-extended-2.6.0.gemspec
+Using rb-fsevent 0.11.2
+4:  gemoji (4.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/gemoji-4.1.0.gemspec
+Using rb-inotify 0.11.1
+1:  sawyer (0.9.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/sawyer-0.9.3.gemspec
+Using sass-listen 4.0.0
+3:  octokit (4.25.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/octokit-4.25.1.gemspec
+Using sass 3.7.4
+5:  typhoeus (1.8.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/typhoeus-1.8.0.gemspec
+2:  github-pages-health-check (1.18.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/github-pages-health-check-1.18.2.gemspec
+Using jekyll-sass-converter 1.5.2
+0:  rb-fsevent (0.11.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/rb-fsevent-0.11.2.gemspec
+Using listen 3.10.1
+Using jekyll-watch 2.2.1
+4:  rb-inotify (0.11.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/rb-inotify-0.11.1.gemspec
+Using rexml 3.4.8
+1:  sass-listen (4.0.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/sass-listen-4.0.0.gemspec
+3:  sass (3.7.4) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/sass-3.7.4.gemspec
+Using kramdown 2.4.0
+5:  jekyll-sass-converter (1.5.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-sass-converter-1.5.2.gemspec
+Using liquid 4.0.4
+Using mercenary 0.3.6
+2:  listen (3.10.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/listen-3.10.1.gemspec
+0:  jekyll-watch (2.2.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-watch-2.2.1.gemspec
+Using pathutil 0.16.2
+4:  rexml (3.4.8) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/rexml-3.4.8.gemspec
+Using rouge 3.30.0
+Using safe_yaml 1.0.5
+1:  kramdown (2.4.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/kramdown-2.4.0.gemspec
+Using webrick 1.9.2
+3:  liquid (4.0.4) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/liquid-4.0.4.gemspec
+Using jekyll 3.10.0
+5:  mercenary (0.3.6) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/mercenary-0.3.6.gemspec
+2:  pathutil (0.16.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/pathutil-0.16.2.gemspec
+Using jekyll-avatar 0.8.0
+Using jekyll-coffeescript 1.2.2
+0:  rouge (3.30.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/rouge-3.30.0.gemspec
+Using jekyll-commonmark 1.4.0
+4:  safe_yaml (1.0.5) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/safe_yaml-1.0.5.gemspec
+Using jekyll-commonmark-ghpages 0.5.1
+1:  webrick (1.9.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/webrick-1.9.2.gemspec
+Using jekyll-default-layout 0.1.5
+3:  jekyll (3.10.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-3.10.0.gemspec
+Using jekyll-feed 0.18.0
+5:  jekyll-avatar (0.8.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-avatar-0.8.0.gemspec
+Using jekyll-gist 1.5.0
+2:  jekyll-coffeescript (1.2.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-coffeescript-1.2.2.gemspec
+Using jekyll-github-metadata 2.16.1
+0:  jekyll-commonmark (1.4.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-commonmark-1.4.0.gemspec
+Using jekyll-include-cache 0.2.1
+4:  jekyll-commonmark-ghpages (0.5.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-commonmark-ghpages-0.5.1.gemspec
+Using mini_portile2 2.8.9
+1:  jekyll-default-layout (0.1.5) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-default-layout-0.1.5.gemspec
+Using html-pipeline 2.14.3
+3:  jekyll-feed (0.18.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-feed-0.18.0.gemspec
+5:  jekyll-gist (1.5.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-gist-1.5.0.gemspec
+Using jekyll-mentions 1.6.0
+Using jekyll-optional-front-matter 0.3.2
+2:  jekyll-github-metadata (2.16.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-github-metadata-2.16.1.gemspec
+Using jekyll-paginate 1.1.0
+0:  jekyll-include-cache (0.2.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-include-cache-0.2.1.gemspec
+Using jekyll-readme-index 0.3.0
+4:  mini_portile2 (2.8.9) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/mini_portile2-2.8.9.gemspec
+Using jekyll-redirect-from 0.17.0
+1:  html-pipeline (2.14.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/html-pipeline-2.14.3.gemspec
+Using jekyll-relative-links 0.6.1
+3:  jekyll-mentions (1.6.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-mentions-1.6.0.gemspec
+Using rubyzip 3.7.1
+5:  jekyll-optional-front-matter (0.3.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-optional-front-matter-0.3.2.gemspec
+Using jekyll-remote-theme 0.6.2
+2:  jekyll-paginate (1.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-paginate-1.1.0.gemspec
+Using jekyll-seo-tag 2.9.1
+0:  jekyll-readme-index (0.3.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-readme-index-0.3.0.gemspec
+4:  jekyll-redirect-from (0.17.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-redirect-from-0.17.0.gemspec
+Using jekyll-sitemap 1.4.0
+Using jekyll-swiss 1.0.0
+1:  jekyll-relative-links (0.6.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-relative-links-0.6.1.gemspec
+Using jekyll-theme-architect 0.2.0
+3:  rubyzip (3.7.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/rubyzip-3.7.1.gemspec
+Using jekyll-theme-cayman 0.2.0
+5:  jekyll-remote-theme (0.6.2) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-remote-theme-0.6.2.gemspec
+Using jekyll-theme-dinky 0.2.0
+2:  jekyll-seo-tag (2.9.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-seo-tag-2.9.1.gemspec
+0:  jekyll-sitemap (1.4.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-sitemap-1.4.0.gemspec
+Using jekyll-theme-hacker 0.2.0
+Using jekyll-theme-leap-day 0.2.0
+4:  jekyll-swiss (1.0.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-swiss-1.0.0.gemspec
+Using jekyll-theme-merlot 0.2.0
+1:  jekyll-theme-architect (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-architect-0.2.0.gemspec
+Using jekyll-theme-midnight 0.2.0
+3:  jekyll-theme-cayman (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-cayman-0.2.0.gemspec
+Using jekyll-theme-minimal 0.2.0
+5:  jekyll-theme-dinky (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-dinky-0.2.0.gemspec
+2:  jekyll-theme-hacker (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-hacker-0.2.0.gemspec
+Using jekyll-theme-modernist 0.2.0
+0:  jekyll-theme-leap-day (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-leap-day-0.2.0.gemspec
+Using jekyll-theme-primer 0.6.0
+Using jekyll-theme-slate 0.2.0
+4:  jekyll-theme-merlot (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-merlot-0.2.0.gemspec
+Using jekyll-theme-tactile 0.2.0
+1:  jekyll-theme-midnight (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-midnight-0.2.0.gemspec
+Using jekyll-theme-time-machine 0.2.0
+3:  jekyll-theme-minimal (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-minimal-0.2.0.gemspec
+Using jekyll-titles-from-headings 0.5.3
+5:  jekyll-theme-modernist (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-modernist-0.2.0.gemspec
+Using jemoji 0.13.0
+2:  jekyll-theme-primer (0.6.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-primer-0.6.0.gemspec
+Using kramdown-parser-gfm 1.1.0
+0:  jekyll-theme-slate (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-slate-0.2.0.gemspec
+Using minima 2.5.1
+4:  jekyll-theme-tactile (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-tactile-0.2.0.gemspec
+Using unicode-display_width 1.8.0
+1:  jekyll-theme-time-machine (0.2.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-theme-time-machine-0.2.0.gemspec
+Using terminal-table 1.8.0
+3:  jekyll-titles-from-headings (0.5.3) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jekyll-titles-from-headings-0.5.3.gemspec
+Using github-pages 233
+5:  jemoji (0.13.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/jemoji-0.13.0.gemspec
+2:  kramdown-parser-gfm (1.1.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/kramdown-parser-gfm-1.1.0.gemspec
+0:  minima (2.5.1) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/minima-2.5.1.gemspec
+4:  unicode-display_width (1.8.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/unicode-display_width-1.8.0.gemspec
+3:  github-pages (233) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/github-pages-233.gemspec
+1:  terminal-table (1.8.0) from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/specifications/terminal-table-1.8.0.gemspec
+Installing nokogiri 1.19.7 with native extensions
+Building native extensions. This could take a while...
+Bundler::InstallError: Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+
+    current directory: /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/nokogiri-1.19.7/ext/nokogiri
+/Users/lucas/.rbenv/versions/3.3.14/bin/ruby extconf.rb
+checking for whether -std=c99 is accepted as CFLAGS... yes
+checking for whether -Wno-declaration-after-statement is accepted as CFLAGS... yes
+checking for whether -O2 is accepted as CFLAGS... yes
+checking for whether -g is accepted as CFLAGS... yes
+checking for whether -Winline is accepted as CFLAGS... yes
+checking for whether -Wmissing-noreturn is accepted as CFLAGS... yes
+checking for whether -Wconversion is accepted as CFLAGS... no
+checking for whether -Wno-error=unused-command-line-argument-hard-error-in-future is accepted as CFLAGS... no
+checking for whether -Wno-unknown-warning-option is accepted as CFLAGS... yes
+Building nokogiri using packaged libraries.
+Static linking is enabled.
+Cross build is disabled.
+checking for iconv.h... yes
+Using mini_portile version 2.8.9
+checking for iconv... yes
+---------- IMPORTANT NOTICE ----------
+Building Nokogiri with a packaged version of libxml2-2.13.9.
+Configuration options: --host\=arm64-apple-darwin27 --enable-static --disable-shared --libdir\=/Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/nokogiri-1.19.7/ports/arm64-darwin27/libxml2/2.13.9/lib --with-legacy --with-iconv\=yes --disable-dependency-tracking --without-python --without-readline --with-c14n --with-debug --with-threads --disable-shared --enable-static RANLIB\=/usr/bin/ranlib CPPFLAGS\= CFLAGS\=-O2\ -g\ -fPIC
+The following patches are being applied:
+  - 0001-Remove-script-macro-support.patch
+  - 0002-Update-entities-to-remove-handling-of-ssi.patch
+  - 0009-allow-wildcard-namespaces.patch
+  - 0010-update-config.guess-and-config.sub-for-libxml2.patch
+  - 0011-rip-out-libxml2-s-libc_single_threaded-support.patch
+  - 0019-xpath-Use-separate-static-hash-table-for-standard-fu.patch
+
+The Nokogiri maintainers intend to provide timely security updates, but if
+this is a concern for you and want to use your OS/distro system library
+instead, then abort this installation process and install nokogiri as
+instructed at:
+
+  https://nokogiri.org/tutorials/installing_nokogiri.html#installing-using-standard-system-libraries
+
+Note, however, that nokogiri cannot guarantee compatibility with every
+version of libxml2 that may be provided by OS/package vendors.
+
+Extracting libxml2-2.13.9.tar.xz into tmp/arm64-apple-darwin27/ports/libxml2/2.13.9... *** extconf.rb failed ***
+Could not create Makefile due to some reason, probably lack of necessary
+libraries and/or headers.  Check the mkmf.log file for more details.  You may
+need configuration options.
+
+Provided configuration options:
+	--with-opt-dir
+	--without-opt-dir
+	--with-opt-include=${opt-dir}/include
+	--without-opt-include
+	--with-opt-lib=${opt-dir}/lib
+	--without-opt-lib
+	--with-make-prog
+	--without-make-prog
+	--srcdir=.
+	--curdir
+	--ruby=/Users/lucas/.rbenv/versions/3.3.14/bin/$(RUBY_BASE_NAME)
+	--help
+	--clean
+	--prevent-strip
+	--enable-system-libraries
+	--disable-system-libraries
+	--use-system-libraries
+	--enable-system-libraries
+	--disable-system-libraries
+	--use-system-libraries
+	--enable-static
+	--disable-static
+	--enable-cross-build
+	--disable-cross-build
+	--enable-cross-build
+	--disable-cross-build
+	--enable-xml2-legacy
+	--disable-xml2-legacy
+	--with-zlib-dir
+	--without-zlib-dir
+	--with-zlib-include=${zlib-dir}/include
+	--without-zlib-include
+	--with-zlib-lib=${zlib-dir}/lib
+	--without-zlib-lib
+	--with-iconv-dir
+	--without-iconv-dir
+	--with-iconv-include=${iconv-dir}/include
+	--without-iconv-include
+	--with-iconv-lib=${iconv-dir}/lib
+	--without-iconv-lib
+	--with-xml2-source-dir
+	--enable-xml2-legacy
+	--disable-xml2-legacy
+/Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:558:in `xzcat_exe': xzcat not found (RuntimeError)
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:569:in `tar_command'
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:580:in `extract_file'
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:141:in `block in extract'
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:139:in `each'
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:139:in `extract'
+	from /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/mini_portile2-2.8.9/lib/mini_portile2/mini_portile.rb:234:in `cook'
+	from extconf.rb:550:in `block (2 levels) in process_recipe'
+	from extconf.rb:329:in `chdir'
+	from extconf.rb:329:in `chdir_for_build'
+	from extconf.rb:550:in `block in process_recipe'
+	from <internal:kernel>:90:in `tap'
+	from extconf.rb:448:in `process_recipe'
+	from extconf.rb:892:in `<main>'
+
+To see why this extension failed to compile, please check the mkmf.log which can be found here:
+
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/extensions/arm64-darwin-27/3.3.0/nokogiri-1.19.7/mkmf.log
+
+extconf failed, exit code 1
+
+Gem files will remain installed in /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/nokogiri-1.19.7 for inspection.
+Results logged to /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/extensions/arm64-darwin-27/3.3.0/nokogiri-1.19.7/gem_make.out
+
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/builder.rb:125:in `run'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/ext_conf_builder.rb:28:in `build'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/builder.rb:193:in `build_extension'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/builder.rb:227:in `block in build_extensions'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/builder.rb:224:in `each'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/ext/builder.rb:224:in `build_extensions'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems/installer.rb:844:in `build_extensions'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/rubygems_gem_installer.rb:164:in `build_extensions'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/rubygems_gem_installer.rb:45:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/source/rubygems.rb:226:in `block in install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems.rb:967:in `time'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/source/rubygems.rb:225:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/gem_installer.rb:68:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/gem_installer.rb:17:in `install_from_spec'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/parallel_installer.rb:208:in `do_install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/parallel_installer.rb:178:in `block in worker_pool'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/worker.rb:71:in `apply_func'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/worker.rb:66:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/worker.rb:57:in `process_queue'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/worker.rb:103:in `block (2 levels) in create_threads'
+
+An error occurred while installing nokogiri (1.19.7), and Bundler cannot continue.
+
+In Gemfile:
+  github-pages was resolved to 233, which depends on
+    jekyll-mentions was resolved to 1.6.0, which depends on
+      html-pipeline was resolved to 2.14.3, which depends on
+        nokogiri
+
+/Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/parallel_installer.rb:252:in `handle_error'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/parallel_installer.rb:97:in `call'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer/parallel_installer.rb:58:in `call'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer.rb:218:in `install'
+  /opt/homebrew/Cellar/rbenv/1.3.2/rbenv.d/exec/gem-rehash/rubygems_plugin.rb:30:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer.rb:87:in `block in run'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems.rb:800:in `block in open_file_with_flock'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems.rb:795:in `open'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems.rb:795:in `open_file_with_flock'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/3.3.0/rubygems.rb:782:in `open_file_with_lock'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/process_lock.rb:13:in `block in lock'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/shared_helpers.rb:106:in `filesystem_access'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/process_lock.rb:12:in `lock'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer.rb:68:in `run'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/installer.rb:20:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/cli/install.rb:50:in `run'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/cli.rb:310:in `block in install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/settings.rb:149:in `temporary'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/cli.rb:309:in `install'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/command.rb:28:in `run'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor.rb:538:in `dispatch'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/cli.rb:35:in `dispatch'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/base.rb:585:in `start'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/cli.rb:29:in `start'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/exe/bundle:28:in `block in <top (required)>'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/lib/bundler/friendly_errors.rb:118:in `with_friendly_errors'
+  /Users/lucas/.rbenv/versions/3.3.14/lib/ruby/gems/3.3.0/gems/bundler-4.1.2/exe/bundle:20:in `<top (required)>'
+  /Users/lucas/.rbenv/versions/3.3.14/bin/bundle:25:in `load'
+  /Users/lucas/.rbenv/versions/3.3.14/bin/bundle:25:in `<main>'
