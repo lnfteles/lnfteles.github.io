@@ -1,6 +1,7 @@
 ---
 title: 'The spectrum and bounded self-adjointness'
-date: 2024-03-27
+author: Lucas N. F. Teles
+date: March 27th 2024
 permalink: /posts/2024/03/the-spectrum-of-bounded-self-adjoint-operators/
 tags:
   - Spectral Theory

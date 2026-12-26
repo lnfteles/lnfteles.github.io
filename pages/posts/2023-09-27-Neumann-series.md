@@ -1,25 +1,13 @@
 ---
-title: Lucas' webpage
+title: Neumann series
 author: Lucas N. F. Teles
-date: September 2023
+date: September 27th 2023
 permalink: /posts/2023/09/Neumann-series/
 tags:
   - Spectral Theory
   - Functional Analysis
   - Banach Spaces
 ---
-
-## Neumann Series
-
-<p style="font-size: 100%;">
-    Inline: $E=mc^2$
-</p>
-
-<div style="font-size: 100%;">
-    $$
-    E=mc^2
-    $$
-</div>
 
 Neumann series are series of bounded linear operators of the form 
 

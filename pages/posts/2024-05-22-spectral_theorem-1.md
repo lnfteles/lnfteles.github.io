@@ -1,6 +1,7 @@
 ---
 title: 'Hilbert, Schmidt and the Spectral Theorem'
-date: 2024-05-22
+author: Lucas N. F. Teles
+date: May 22nd 2024
 permalink: /posts/2024/05/the-spectral-theorem-1/
 tags:
   - Spectral Theory

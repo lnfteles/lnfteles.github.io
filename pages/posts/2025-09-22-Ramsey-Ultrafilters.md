@@ -1,6 +1,7 @@
 ---
 title: "Refining Ramsey's theorem with ultrafilters"
-date: 2025-09-22
+author: Lucas N. F. Teles
+date: September 22nd 2025
 permalink: /posts/2025/09/refining-ramseys-theorem-with-ultrafilters/
 tags:
   - Set Theory
@@ -38,7 +39,7 @@ $$ E_A = {\\{F \in \mathcal{F}: A \in F \text{ or } \omega \setminus A \in F\\} 
 
 for every infinite $A \subseteq \omega$ are also dense (due to the fact that any filter on $\omega$ may be extended to an ultrafilter). As is natural in applications of MA, these sets codify respectively the property satisfied by the above definition and the defining property of ultrafilters, we wish then to find a filter which is generic to the set $\mathcal{D}$ of all these dense sets and taking the union of the elements of this filter construct a Ramsey ultrafilter.
 
-However, it is not so straight forward since there are continuum many colorings $f:[\omega]^n \to k$, for all choices of $n,k \in \mathbb{Z}$ (since $\bigcup_{k \in \omega} |k|^{\aleph_0} = 2^{\aleph_0}$). So we won't use MA as of yet, what we will do is construct our desidered $\mathcal{D}$-generic filter using transfinite induction: First consider and ordering of $\mathcal{D}$
+However, it is not so straight forward since there are continuum many colorings $f:\[\omega\]^n \to k$, for all choices of $n,k \in \mathbb{Z}$ (since $\bigcup_{k \in \omega} \vert k \vert^{\aleph_0} = 2^{\aleph_0}$ ). So we won't use MA as of yet, what we will do is construct our desidered $\mathcal{D}$-generic filter using transfinite induction: First consider and ordering of $\mathcal{D}$
 
 $$\mathcal{D} = { \\{D_\beta: \beta \le 2^{\aleph_0}\\} }\cup { \\{ E_\gamma : \gamma \le 2^{\aleph_0} \\} }.$$
 
